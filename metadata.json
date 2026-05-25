@@ -1,0 +1,6 @@
+{
+  "name": "PlayStar Digital",
+  "description": "Premium multi-tab music catalog distribution and royalty tracking dashboard for content creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
